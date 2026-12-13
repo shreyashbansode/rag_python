@@ -1,0 +1,20 @@
+
+Python is a high-level, interpreted, general-purpose programming language known for its simple syntax, readability, and versatility. It is widely used in web development, automation, data science, machine learning, artificial intelligence, and backend development.
+
+Key Features of Python:
+- Easy to learn and understand.
+- Interpreted programming language.
+- Dynamically typed.
+- Object-oriented programming support.
+- Large collection of built-in libraries.
+- Supports functional and procedural programming.
+- Cross-platform compatibility.
+- Extensive third-party package ecosystem.
+Applications of Python:
+1. Web Development – Django, Flask, FastAPI.
+2. Artificial Intelligence – LangChain, TensorFlow, PyTorch.
+3. Data Science – Pandas, NumPy.
+4. Automation – File handling, scripting, task automation.
+5. Backend Development – REST APIs and database integration.
+6. Machine Learning – Predictive models and data analysis.
+
